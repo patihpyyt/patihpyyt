@@ -14,7 +14,7 @@ Passionate about transforming ideas into interactive web experiences. Currently 
   <a href="https://instagram.com/tan_boy99" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" />
   </a>
-  <a href="https://tiktok.com/@atokka" target="_blank">
+  <a href="https://www.tiktok.com/@pyyt995?is_from_webapp=1&sender_device=pc" target="_blank">
     <img src="https://img.shields.io/badge/TikTok-%23000000.svg?style=for-the-badge&logo=TikTok&logoColor=white" />
   </a>
 </p>
